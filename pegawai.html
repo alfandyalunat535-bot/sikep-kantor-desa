@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Data Pegawai - SIKEP Desa</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="app-shell">
+<aside class="sidebar"><a class="brand" href="dashboard.html"><span class="brand-mark small">SD</span><span><b>SIKEP Desa</b><small>Administrasi Pegawai</small></span></a><div class="nav-caption">MENU UTAMA</div><nav><a class="nav-link" href="dashboard.html">▦ <span>Dashboard</span></a><a class="nav-link active" href="pegawai.html">♙ <span>Data Pegawai</span></a><a class="nav-link" href="jabatan.html">▤ <span>Data Jabatan</span></a><a class="nav-link" href="bagian.html">▥ <span>Data Bagian</span></a><a class="nav-link" href="laporan.html">▧ <span>Laporan</span></a></nav><div class="sidebar-bottom"><div class="profile-mini"><div class="avatar">A</div><div><b>Administrator</b><small>Admin Sistem</small></div></div><button class="nav-link logout" data-logout>↪ <span>Keluar</span></button></div></aside>
+<main class="main"><header class="topbar"><div><p class="eyebrow">PENGELOLAAN DATA</p><h1>Data Pegawai</h1></div><div class="top-user"><span class="status-dot"></span> Admin</div></header>
+<section class="panel"><div class="panel-heading"><div><h3>Daftar Pegawai</h3><p class="muted">Tambah, ubah, cari, dan hapus data pegawai desa.</p></div><button class="btn primary" id="addEmployeeBtn">＋ Tambah Pegawai</button></div>
+<div class="toolbar"><input id="employeeSearch" class="search-input" placeholder="Cari nama, ID, jabatan, atau bagian..."><span class="muted" id="employeeCount"></span></div>
+<div class="table-wrap"><table><thead><tr><th>No.</th><th>ID Pegawai</th><th>Nama</th><th>Jabatan</th><th>Bagian</th><th>No. Telepon</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="employeeRows"></tbody></table></div>
+</section><p class="footer-note">Data tersimpan pada LocalStorage browser yang sedang digunakan.</p></main></div>
+<div class="modal-backdrop" id="employeeModal"><section class="modal"><div class="modal-head"><div><h2 id="modalTitle">Tambah Pegawai</h2><p class="muted">Lengkapi informasi pegawai di bawah ini.</p></div><button class="icon-button" id="closeModal" aria-label="Tutup">×</button></div>
+<form id="employeeForm"><input type="hidden" id="editIndex"><div class="form-grid">
+<div><label for="empId">NIP / ID Pegawai *</label><input id="empId" required placeholder="Contoh: DESA001"></div>
+<div><label for="empName">Nama Lengkap *</label><input id="empName" required placeholder="Nama lengkap"></div>
+<div><label for="empGender">Jenis Kelamin</label><select id="empGender"><option>Laki-laki</option><option>Perempuan</option></select></div>
+<div><label for="empPhone">No. Telepon</label><input id="empPhone" placeholder="08xxxxxxxxxx"></div>
+<div><label for="empPosition">Jabatan</label><select id="empPosition"></select></div>
+<div><label for="empSection">Bagian</label><select id="empSection"></select></div>
+<div><label for="empStatus">Status</label><select id="empStatus"><option>Aktif</option><option>Nonaktif</option></select></div>
+<div><label for="empJoin">Tanggal Bergabung</label><input id="empJoin" type="date"></div>
+<div class="span-two"><label for="empAddress">Alamat</label><textarea id="empAddress" rows="2" placeholder="Alamat tempat tinggal"></textarea></div>
+</div><div class="modal-actions"><button type="button" class="btn secondary" id="cancelModal">Batal</button><button type="submit" class="btn primary">Simpan Data</button></div></form></section></div>
+<script src="js/script.js"></script></body></html>

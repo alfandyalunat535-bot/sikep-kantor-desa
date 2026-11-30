@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIKEP Desa - Sistem Informasi Kepegawaian</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <div class="brand-mark">SD</div>
+    <p class="eyebrow">PEMERINTAH DESA</p>
+    <h1>SIKEP Desa</h1>
+    <p class="muted">Sistem Informasi Kepegawaian Kantor Desa</p>
+    <form id="loginForm">
+      <label for="username">Nama pengguna</label>
+      <input id="username" name="username" autocomplete="username" placeholder="Masukkan nama pengguna" required>
+      <label for="password">Kata sandi</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi" required>
+      <button class="btn primary full" type="submit">Masuk ke aplikasi</button>
+      <p id="loginError" class="error" role="alert"></p>
+    </form>
+    <div class="demo-note"><strong>Akun demo</strong><br>Username: <code>admin</code> · Password: <code>admin123</code></div>
+    <p class="tiny muted">Versi pembelajaran · Data disimpan di browser perangkat ini</p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
